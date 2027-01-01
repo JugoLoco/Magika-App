@@ -12,7 +12,7 @@ Versión 1.0 · Android 10 o posterior · En español, inglés y francés · Gra
 &nbsp;
 <a href="https://cafecito.app/jugoloco"><img src="imagenes/boton-cafecito.webp" alt="Invitar un cafecito" height="46"></a>
 
-[Qué trae](#qué-trae) · [Instalar](#instalar) · [Privacidad](#privacidad) · [Versión 1.0](#versión-10) · [Apoyar](#apoyar) · [Créditos](#créditos)
+[Qué trae](#qué-trae) · [Instalar](#instalar) · [Preguntas](#preguntas-comunes) · [Privacidad](#privacidad) · [Versión 1.0](#versión-10) · [Apoyar](#apoyar) · [Créditos](#créditos)
 
 <p><img src="imagenes/numeros.webp" alt="33 niveles, 29 materias, 6 mazos, 28 salas y 218 libros" width="100%"></p>
 
@@ -51,11 +51,54 @@ Magika reúne en un solo libro lo que suele estar repartido en muchos: se abre c
 2. Ábrelo en tu teléfono. Si Android lo pide, permite instalar desde el navegador o el gestor de archivos.
 3. Cuando salga una versión nueva, Magika te avisa al abrirla y se actualiza sola al tocar «Actualizar». Tu progreso se conserva.
 
+> [!IMPORTANT]
+> Bájala solo de esta página y compara su huella SHA-256 con la publicada en la versión.
+
+### Qué necesitas
+
+| Parte | Qué hace falta |
+|---|---|
+| **Teléfono** | Android 10 o posterior |
+| **Espacio** | La descarga pesa unos 134 MB |
+| **Internet** | Para bajarla, buscar versiones nuevas, registrar el nombre mágico y enviar la tesis final |
+
 ## Idiomas
 
 Magika usa el idioma de tu teléfono: español, inglés o francés. Con cualquier otro, se abre en inglés. Puedes cambiarlo en Ajustes.
 
 **Las consultas se atienden solo en español.** *Support is available in Spanish only.*
+
+## Preguntas comunes
+
+<details>
+<summary><b>¿Cómo paso mi progreso a otro teléfono?</b></summary>
+<br>
+
+En Ajustes, guarda una copia y ábrela en el otro. Es un archivo `.mgk` cifrado, que solo Magika puede abrir, y trae también tus notas del grimorio.
+</details>
+
+<details>
+<summary><b>¿Cómo se actualiza?</b></summary>
+<br>
+
+Magika te avisa al abrirla cuando hay una versión nueva. Tocas «Actualizar» y se instala encima, sin perder nada.
+</details>
+
+<details>
+<summary><b>¿Hay que pagar algo?</b></summary>
+<br>
+
+No. Magika es gratis y se mantiene con propinas.
+</details>
+
+<details>
+<summary><b>¿Hay para iPhone?</b></summary>
+<br>
+
+No. Por ahora es solo para Android.
+</details>
+
+¿Encontraste una falla o tienes una idea? [Abre un aviso](https://github.com/JugoLoco/Magika-App/issues).
 
 ## Privacidad
 
@@ -98,7 +141,7 @@ Los estudios y las prácticas de Magika son gratis para todos y se mantienen con
 
 ## Derechos
 
-© 2026 JugoLoco. Todos los derechos reservados, salvo las partes de otros autores, que siguen con su licencia. Magika es gratis para usar. Su código, sus textos y sus láminas no se pueden copiar, modificar ni volver a publicar sin permiso.
+© 2026-2027 JugoLoco. Todos los derechos reservados, salvo las partes de otros autores, que siguen con su licencia. Magika es gratis para usar. Su código, sus textos y sus láminas no se pueden copiar, modificar ni volver a publicar sin permiso.
 
 <div align="center">
 
